@@ -1,0 +1,346 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/WELCOME/Downloads/recon_trunc_mul_codes/recon_trunc_mul_codes
+vAC_COM
+Z1 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+Z2 !s110 1781449005
+!i10b 1
+!s100 TejlzO[j2G`BNFMK8dNmZ0
+IzO8^Inj4RcjDZfSX_4ITM0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 !s105 tb_sv_unit
+S1
+R0
+Z5 w1781448141
+8AC_COMP.v
+Z6 FAC_COMP.v
+L0 1
+Z7 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z8 !s108 1781449005.000000
+Z9 !s107 scoreboard.sv|monitor.sv|driver.sv|generator.sv|environment.sv|transaction.sv|RECON_MUL_APPR.v|PPD.v|EDC_COM.v|APP_COM.v|AC_COMP.v|mux2x1.v|FA.v|HA.v|interface.sv|tb.sv|
+Z10 !s90 -reportprogress|300|-cover|fcbest|tb.sv|
+!i113 0
+Z11 !s102 -cover fcbest
+Z12 o-cover fcbest -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 tCvgOpt 0
+n@a@c_@c@o@m
+vAPP_COM
+R1
+R2
+!i10b 1
+!s100 ;6cNV]5a5AFi`>>>iQZ:41
+ImfmzVaVLO3Kk8L]Czie?E0
+R3
+R4
+S1
+R0
+R5
+8APP_COM.v
+Z14 FAPP_COM.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@a@p@p_@c@o@m
+Tbrev_testcase
+!s110 1781449028
+VRS;L<5F3TSH@VLOQC[6@41
+Z15 04 2 4 work tb fast 0
+Z16 !s102 +cover=fcbest
+Z17 o+cover=fcbest
+R13
+nbrev_testcase
+Z18 OL;O;10.7c;67
+R0
+vEDC_COM
+R1
+R2
+!i10b 1
+!s100 @IWC4?AO3ESUTP335ZXGF0
+ILaY6OJD3mI=_kM`PnPAfO3
+R3
+R4
+S1
+R0
+R5
+8EDC_COM.v
+Z19 FEDC_COM.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@e@d@c_@c@o@m
+Tevenodd_testcase
+!s110 1781449035
+V^KEU]G^>V1i9>bMQ9gC?71
+R15
+R16
+R17
+R13
+nevenodd_testcase
+R18
+vFA
+R1
+R2
+!i10b 1
+!s100 MENZb=nLAP45VEJ9B6lJ43
+Ie[HlM6gJP[TH3j8G6_b=<1
+R3
+R4
+S1
+R0
+R5
+8FA.v
+Z20 FFA.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@f@a
+vHA
+R1
+R2
+!i10b 1
+!s100 ?NYTUQ0GhAXX=hAm6mS4F0
+I]oRgN8FT<7^lBJKnk>_M>1
+R3
+R4
+S1
+R0
+R5
+8HA.v
+Z21 FHA.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@h@a
+Tinc_testcase
+!s110 1781449020
+Vm1O8EiDYGzNj8?j;A4Sek3
+R15
+R16
+R17
+R13
+ninc_testcase
+R18
+R0
+Yintf
+R1
+R2
+!i10b 1
+!s100 Gcc`DCeTQK@LHeBK<[V8N3
+Ij@f]U=1zUn0OFP7V3J8J43
+R3
+R4
+S1
+R0
+R5
+8interface.sv
+Z22 Finterface.sv
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+vmux2x1
+R1
+R2
+!i10b 1
+!s100 [QOGO?FPF<mHI94JjTCKg2
+I?genUKKeGkK9mlSLYN5781
+R3
+R4
+S1
+R0
+R5
+8mux2x1.v
+Z23 Fmux2x1.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+vPPD
+R1
+R2
+!i10b 1
+!s100 IDXBXDJ5L94>^H4YYfmSz1
+IZIbU3Z`cQ_?z17R?D>gl93
+R3
+R4
+S1
+R0
+R5
+8PPD.v
+Z24 FPPD.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@p@p@d
+Trand_testcase
+R2
+V;^FR@JPST:HKnFFFAiEC[3
+R15
+R16
+R17
+R13
+nrand_testcase
+R18
+R0
+vRECON_MUL_APPR
+R1
+R2
+!i10b 1
+!s100 7Xn5R3?OW9fEo`IGKBBUC2
+I@=Gi@U:mPOJmfgZFIAf:d3
+R3
+R4
+S1
+R0
+R5
+8RECON_MUL_APPR.v
+Z25 FRECON_MUL_APPR.v
+L0 1
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+n@r@e@c@o@n_@m@u@l_@a@p@p@r
+vtb
+R1
+DXx4 work 10 tb_sv_unit 0 22 74VkD;LW3RmE4eTZSo0Ol0
+R3
+r1
+!s85 0
+!i10b 1
+!s100 >lYGfBFCoTHYidAS8T=E=3
+Ilj2AAEU9YX5cYALF`1?AN0
+R4
+S1
+R0
+R5
+Z26 8tb.sv
+Z27 Ftb.sv
+L0 12
+R7
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13
+Xtb_sv_unit
+!s115 intf
+R1
+V74VkD;LW3RmE4eTZSo0Ol0
+r1
+!s85 0
+!i10b 1
+!s100 B8[5cQR5FiBB38@LUlS9j1
+I74VkD;LW3RmE4eTZSo0Ol0
+!i103 1
+S1
+R0
+R5
+R26
+R27
+R22
+R21
+R20
+R23
+R6
+R14
+R19
+R24
+R25
+Ftransaction.sv
+Fenvironment.sv
+Fgenerator.sv
+Fdriver.sv
+Fmonitor.sv
+Fscoreboard.sv
+L0 1
+R7
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R13

@@ -1,0 +1,4 @@
+rand_testcase
+inc_testcase
+brev_testcase
+evenodd_testcase
